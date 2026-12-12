@@ -4,7 +4,7 @@ export const business: Business = {
   slug: 'remitspindle',
   name: 'RemitSpindle',
   domain: 'remitspindle.top',
-  email: 'adaeze@remitspindle.top',
+  email: 'ifeoluwa@remitspindle.top',
   tagline: 'Match payments. Clear exceptions faster.',
   industries: ['Finance & Accounting', 'Accounts Receivable', 'Automation'],
   description:
@@ -45,10 +45,10 @@ export const business: Business = {
   },
   founders: [
     {
-      name: 'Adaeze Okafor',
+      name: 'Ifeoluwa Bankole',
       role: 'Founder & CEO',
       location: 'Lagos',
-      bio: 'Adaeze is an accounts receivable lead who has run month-end cash application for wholesale and distribution businesses. Adaeze has matched countless bulk transfers to invoice lists by hand, chased customers for missing remittance advice and explained unapplied cash to auditors. Adaeze founded RemitSpindle so AR teams spend their time on genuine exceptions, not on copying references between spreadsheets.',
+      bio: 'Ifeoluwa is an accounts receivable lead who has run month-end cash application for wholesale and distribution businesses. Ifeoluwa has matched countless bulk transfers to invoice lists by hand, chased customers for missing remittance advice and explained unapplied cash to auditors. Ifeoluwa founded RemitSpindle so AR teams spend their time on genuine exceptions, not on copying references between spreadsheets.',
       focus: ['Accounts receivable operations', 'Customer discovery', 'Product direction'],
       quote: 'A payment is only cleared when someone can say which invoices it paid — and why.',
     },
@@ -169,7 +169,7 @@ export const business: Business = {
     heading: 'Built by people who have cleared unapplied cash at month end.',
     paragraphs: [
       'RemitSpindle helps distributors match bulk customer payments to open invoices. It extracts references from remittance documents and ranks likely allocations, so finance staff spend their time on the exceptions that need judgement.',
-      'Adaeze Okafor ran cash application for wholesale and distribution businesses and knows how long a single unexplained transfer can take to clear. Femi Lawal builds the extraction pipeline and matching rules on AWS, designed so every suggestion can be checked against its source in seconds.',
+      'Ifeoluwa Bankole ran cash application for wholesale and distribution businesses and knows how long a single unexplained transfer can take to clear. Femi Lawal builds the extraction pipeline and matching rules on AWS, designed so every suggestion can be checked against its source in seconds.',
     ],
     principles: [
       { title: 'Staff decide', body: 'Software proposes allocations; people approve them.' },

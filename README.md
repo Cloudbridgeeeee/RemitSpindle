@@ -7,10 +7,10 @@ AI cash application software that helps distributors match bulk customer payment
 Marketing website and interactive product demonstration for RemitSpindle.
 
 - Industry: Finance & Accounting, Accounts Receivable, Automation
-- Founder: Adaeze Okafor (Founder & CEO)
+- Founder: Ifeoluwa Bankole (Founder & CEO)
 - Co-founder: Femi Lawal (Co-founder & CTO)
 
-- Contact: adaeze@remitspindle.top
+- Contact: ifeoluwa@remitspindle.top
 - Business model: Monthly plans by payment volume
 
 ## Stack
