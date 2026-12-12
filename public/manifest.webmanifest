@@ -1,0 +1,16 @@
+{
+  "name": "RemitSpindle",
+  "short_name": "RemitSpindle",
+  "description": "AI cash application software that helps distributors match bulk customer payments to open invoices. RemitSpindle extracts references from remittance documents and ranks likely allocations so finance staff can review, approve and export them.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f8f7",
+  "theme_color": "#f5f8f7",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
